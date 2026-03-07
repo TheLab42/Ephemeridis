@@ -1,7 +1,10 @@
 Politique de confidentialité – Ephemeridis
 
-Ephemeridis ne collecte aucune donnée personnelle.
-Aucune donnée n’est transmise à des tiers.
-Aucune création de compte n’est requise.
+Ephemeridis ne collecte, ne stocke et ne transmet aucune donnée personnelle.
+
+L’application fonctionne entièrement hors ligne et ne nécessite
+ni création de compte, ni identification.
+
+Aucune donnée n’est partagée avec des tiers.
 
 Dernière mise à jour : décembre 2025
